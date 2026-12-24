@@ -71,3 +71,7 @@ _Autonomous electric tractors and other agricultural equipment_
 
 - GPA: 3.77 | Courses: Operating Systems, Hardware and Computer Organization, Data Structures and Algorithms
 - As a Teaching Assistant for CSE 180: taught data manipulation, visualization, and statistics
+
+### <span>[iFixit Pro Repair Academy](https://www.ifixit.com/ifixit-pro-repair-academy) -- Level 3 Microsoldering and Board Repair</span> <span>Sept 2026 -- Oct 2026</span>
+
+- Two-week intensive microsoldering and board repair training: schematics, diagnostics, and microscope SMD soldering
